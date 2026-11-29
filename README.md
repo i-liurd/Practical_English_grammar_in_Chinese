@@ -16,4 +16,4 @@ this repository aim to teach the practical parts of English grammar in chinese. 
 形式主语
 分裂结构（强调句）
 逻辑主语（尤其是独立主格结构）
-其它内容敬请期待👍
+其它内容敬请期待👍比较懒，所以更新随缘。
